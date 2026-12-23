@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86076004591",
+    "project_id": "babelioapp-cc8ea",
+    "storage_bucket": "babelioapp-cc8ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86076004591:android:97379aa06004b0c718631a",
+        "android_client_info": {
+          "package_name": "com.example.babelio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbgc2gRzCUyQ7cs1V_KToLNkPzFCg2Vg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
